@@ -1,13 +1,19 @@
 # QAZTERM Android
 
-A transparent Android terminal-style launcher with a home-screen clock-ring widget.
+Android terminal app with a home-screen circular clock widget.
 
-## Interaction
-- Install the normal, visible QAZTERM app from its launcher icon.
-- Add the **QAZTERM Clock** widget to the Android home screen.
-- Tap the clock ring on the widget to open the terminal.
-- The app uses a normal Activity only. It does not create overlays, hide itself, monitor other apps, or run a background service.
-- Android launchers reserve long-press on widgets for moving/resizing them; therefore the reliable launch action is a tap.
+## User experience
 
-## Build
-The GitHub Actions workflow builds a debug APK and uploads it as an artifact on each push to `main`.
+1. Install QAZTERM as a normal, visible Android app.
+2. Add the **QAZTERM Clock** widget to the Android home screen.
+3. Tap the circular clock to open the terminal.
+4. The widget is passive everywhere else. No overlay, background monitoring, accessibility service, or hidden launcher component is used.
+
+Android launchers reserve long-press on widgets for moving or resizing them. Tap the clock ring to launch reliably.
+
+## Build APK
+
+Push to `main` or run the **Build QAZTERM Android APK** workflow manually. The workflow builds a debug APK and uploads it as the `QAZTERM-debug-apk` artifact.
+
+Application ID: `kz.qazterm`
+Minimum Android: 6.0 (API 23)
