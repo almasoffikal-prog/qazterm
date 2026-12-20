@@ -3,7 +3,7 @@
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="4dp">
+    android:padding="8dp">
 
     <FrameLayout
         android:id="@+id/clock_ring"
@@ -13,35 +13,18 @@
         android:background="@drawable/widget_ring"
         android:contentDescription="QAZTERM терминалын ашу">
 
-        <LinearLayout
+        <TextClock
+            android:id="@+id/clock"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:format12Hour="h:mm"
+            android:format24Hour="HH:mm"
             android:gravity="center"
-            android:orientation="vertical">
-
-            <TextClock
-                android:id="@+id/clock"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:format12Hour="h:mm"
-                android:format24Hour="HH:mm"
-                android:gravity="center"
-                android:includeFontPadding="false"
-                android:textColor="#00F58A"
-                android:textSize="26sp"
-                android:fontFamily="monospace"
-                android:clickable="true"
-                android:focusable="true" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="3dp"
-                android:fontFamily="monospace"
-                android:letterSpacing="0.18"
-                android:text="QAZTERM"
-                android:textColor="#789A82"
-                android:textSize="8sp" />
-        </LinearLayout>
+            android:includeFontPadding="false"
+            android:textColor="#00F58A"
+            android:textSize="27sp"
+            android:fontFamily="monospace"
+            android:clickable="true"
+            android:focusable="true" />
     </FrameLayout>
 </FrameLayout>
