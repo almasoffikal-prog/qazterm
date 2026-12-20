@@ -1,37 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item>
-        <shape android:shape="oval">
-            <solid android:color="#102018" />
-            <stroke
-                android:width="1dp"
-                android:color="#345B43" />
-        </shape>
-    </item>
-
-    <item
-        android:insetLeft="5dp"
-        android:insetTop="5dp"
-        android:insetRight="5dp"
-        android:insetBottom="5dp">
-        <shape android:shape="oval">
-            <solid android:color="#09130D" />
-            <stroke
-                android:width="1dp"
-                android:color="#00D979" />
-        </shape>
-    </item>
-
-    <item
-        android:insetLeft="10dp"
-        android:insetTop="10dp"
-        android:insetRight="10dp"
-        android:insetBottom="10dp">
-        <shape android:shape="oval">
-            <solid android:color="#09130D" />
-            <stroke
-                android:width="1dp"
-                android:color="#244632" />
-        </shape>
-    </item>
-</layer-list>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="#E908100C" />
+    <stroke android:width="2dp" android:color="#00D979" />
+    <padding android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp" />
+</shape>
